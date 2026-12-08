@@ -1,10 +1,10 @@
 [
     {
-        "id": "melodies-and-motifs-in-the-mountains-985780-2026-12-07",
+        "id": "melodies-and-motifs-in-the-mountains-7f0843-2026-12-08",
         "title": "Melodies and Motifs in the Mountains",
         "venue": "Chiang Mai (see listing)",
         "neighborhood": "Chiang Mai",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "time": "All day",
         "category": "Culture",
         "type": "culture",
@@ -18,143 +18,6 @@
         "source": "citylife"
     },
     {
-        "id": "free-yoga-in-the-park-77dda3-2026-12-07",
-        "title": "Free Yoga in the Park",
-        "venue": "Nong Buak Haad Park",
-        "neighborhood": "Old City",
-        "date": "2026-12-07",
-        "time": "9:00 AM",
-        "category": "Workouts",
-        "type": "workout",
-        "is_free": true,
-        "timeStatus": "Tonight",
-        "description": "Volunteer teachers lead a donation-free morning class on the grass; bring a mat or rent one at the gate. It starts at 9:00 AM on Monday 7 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
-        "link": "",
-        "mapsUrl": "https://maps.google.com/?q=Nong+Buak+Haad+Park+Chiang+Mai",
-        "tags": [
-            "yoga",
-            "weekly"
-        ],
-        "imageUrl": "./assets/images/opt/yoga_park-960.jpg",
-        "source": "recurring",
-        "lat": 18.782,
-        "lng": 98.9793
-    },
-    {
-        "id": "kalm-village-craft-galleries-721112-2026-12-07",
-        "title": "Kalm Village Craft Galleries",
-        "venue": "Kalm Village",
-        "neighborhood": "Old City",
-        "date": "2026-12-07",
-        "time": "9:30 AM - 6:30 PM",
-        "category": "Culture",
-        "type": "culture",
-        "is_free": true,
-        "timeStatus": "Tonight",
-        "description": "A quiet compound of textile and craft galleries, a library and courtyards inside the Old City. It starts at 9:30 AM on Monday 7 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
-        "link": "https://www.kalmvillage.com/",
-        "mapsUrl": "https://maps.google.com/?q=Kalm+Village+Chiang+Mai",
-        "tags": [
-            "art-exhibition",
-            "weekly"
-        ],
-        "imageUrl": "./assets/images/opt/culture-960.jpg",
-        "source": "recurring"
-    },
-    {
-        "id": "monk-chat-at-wat-suan-dok-b6d49e-2026-12-07",
-        "title": "Monk Chat at Wat Suan Dok",
-        "venue": "Wat Suan Dok",
-        "neighborhood": "Nimman",
-        "date": "2026-12-07",
-        "time": "5:00 PM - 7:00 PM",
-        "category": "Soul",
-        "type": "soul",
-        "is_free": true,
-        "timeStatus": "Tonight",
-        "description": "Monks from the Buddhist university sit down with visitors for open conversation about monastic life and practice. It starts at 5:00 PM on Monday 7 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
-        "link": "",
-        "mapsUrl": "https://maps.google.com/?q=Wat+Suan+Dok+Chiang+Mai",
-        "tags": [
-            "monk-chat",
-            "weekly"
-        ],
-        "imageUrl": "./assets/images/opt/soul-960.jpg",
-        "source": "recurring",
-        "lat": 18.7882,
-        "lng": 98.9677
-    },
-    {
-        "id": "live-bands-at-the-riverside-96a461-2026-12-07",
-        "title": "Live Bands at The Riverside",
-        "venue": "The Riverside Bar & Restaurant",
-        "neighborhood": "Riverside",
-        "date": "2026-12-07",
-        "time": "8:00 PM",
-        "category": "Live Music",
-        "type": "music",
-        "is_free": true,
-        "timeStatus": "Tonight",
-        "description": "Cover bands play nightly on both sides of the road at this long-standing spot on the Ping River. It starts at 8:00 PM on Monday 7 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
-        "link": "https://riverside1984.com/",
-        "mapsUrl": "https://maps.google.com/?q=The+Riverside+Bar+%26+Restaurant+Chiang+Mai",
-        "tags": [
-            "live-band",
-            "weekly"
-        ],
-        "imageUrl": "./assets/images/opt/live_music-960.jpg",
-        "source": "recurring",
-        "lat": 18.7907,
-        "lng": 99.0035
-    },
-    {
-        "id": "live-jazz-at-north-gate-733d7a-2026-12-07",
-        "title": "Live Jazz at North Gate",
-        "venue": "North Gate Jazz Co-Op",
-        "neighborhood": "Old City",
-        "date": "2026-12-07",
-        "time": "8:30 PM",
-        "category": "Live Music",
-        "type": "music",
-        "is_free": true,
-        "timeStatus": "Tonight",
-        "description": "Chiang Mai's best-known jazz room hosts a different band most nights, with the crowd spilling onto the pavement by Chang Phueak Gate. It starts at 8:30 PM on Monday 7 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
-        "link": "https://www.facebook.com/northgate.jazzcoop",
-        "mapsUrl": "https://maps.google.com/?q=North+Gate+Jazz+Co-Op+Chiang+Mai",
-        "tags": [
-            "jazz",
-            "weekly"
-        ],
-        "imageUrl": "./assets/images/opt/music-960.jpg",
-        "source": "recurring",
-        "lat": 18.7955,
-        "lng": 98.9866
-    },
-    {
-        "id": "monday-open-mic-at-boy-blues-bar-229c16-2026-12-07",
-        "title": "Monday Open Mic at Boy Blues Bar",
-        "venue": "Boy Blues Bar (Kalare Night Bazaar)",
-        "neighborhood": "Riverside",
-        "date": "2026-12-07",
-        "time": "9:00 PM",
-        "category": "Live Music",
-        "type": "music",
-        "is_free": true,
-        "timeStatus": "Tonight",
-        "description": "Anyone can sign up to play a few songs with or without the house band. It starts at 9:00 PM on Monday 7 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
-        "link": "",
-        "mapsUrl": "https://maps.google.com/?q=Boy+Blues+Bar+%28Kalare+Night+Bazaar%29+Chiang+Mai",
-        "tags": [
-            "open-mic",
-            "blues",
-            "weekly"
-        ],
-        "imageUrl": "./assets/images/opt/music-960.jpg",
-        "source": "recurring",
-        "lat": 18.7853,
-        "lng": 99.0003
-    },
-    {
         "id": "free-yoga-in-the-park-a8f247-2026-12-08",
         "title": "Free Yoga in the Park",
         "venue": "Nong Buak Haad Park",
@@ -164,7 +27,7 @@
         "category": "Workouts",
         "type": "workout",
         "is_free": true,
-        "timeStatus": "Tomorrow",
+        "timeStatus": "Tonight",
         "description": "Volunteer teachers lead a donation-free morning class on the grass; bring a mat or rent one at the gate. It starts at 9:00 AM on Tuesday 8 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "",
         "mapsUrl": "https://maps.google.com/?q=Nong+Buak+Haad+Park+Chiang+Mai",
@@ -178,46 +41,6 @@
         "lng": 98.9793
     },
     {
-        "id": "the-best-thai-cooking-class-in-chiang-ma-00adc3-2026-12-08",
-        "title": "The Best Thai Cooking Class in Chiang Mai (Half-Day)",
-        "venue": "Chiang Mai (see listing)",
-        "neighborhood": "Chiang Mai",
-        "date": "2026-12-08",
-        "time": "9:00 AM - 1:30 PM",
-        "category": "Courses",
-        "type": "courses",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "The Best Thai Cooking Class in Chiang Mai (Half-Day) is a talk-and-learn session in Chiang Mai. It starts at 9:00 AM on Tuesday 8 December. Hosted by Things to Do & Tours in South East Asia. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/things-to-do-tours-in-south-east-asia/events/317667329/",
-        "mapsUrl": "https://maps.google.com/?q=Chiang+Mai",
-        "tags": [
-            "class"
-        ],
-        "imageUrl": "./assets/images/opt/courses-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "the-heart-it-s-not-what-you-think-1a26ba-2026-12-08",
-        "title": "The Heart. It's Not What You Think",
-        "venue": "4Seas Nimman Coliving Coworking Space",
-        "neighborhood": "Nimman",
-        "date": "2026-12-08",
-        "time": "9:00 AM - 10:30 AM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "The Heart. It's Not What You Think is an easy way to meet people in town at 4Seas Nimman Coliving Coworking Space. It starts at 9:00 AM on Tuesday 8 December. Hosted by Zuzalu Longevity Chiang Mai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/zuzalu-longevity-chiang-mai/events/317699592/",
-        "mapsUrl": "https://maps.google.com/?q=4Seas+Nimman+Coliving+Coworking+Space+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
         "id": "kalm-village-craft-galleries-70fc69-2026-12-08",
         "title": "Kalm Village Craft Galleries",
         "venue": "Kalm Village",
@@ -227,7 +50,7 @@
         "category": "Culture",
         "type": "culture",
         "is_free": true,
-        "timeStatus": "Tomorrow",
+        "timeStatus": "Tonight",
         "description": "A quiet compound of textile and craft galleries, a library and courtyards inside the Old City. It starts at 9:30 AM on Tuesday 8 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "https://www.kalmvillage.com/",
         "mapsUrl": "https://maps.google.com/?q=Kalm+Village+Chiang+Mai",
@@ -239,166 +62,6 @@
         "source": "recurring"
     },
     {
-        "id": "step-by-step-buddhist-study-taster-class-fac468-2026-12-08",
-        "title": "Step-by-Step Buddhist Study: Taster Class · 次第学佛体验课",
-        "venue": "清迈真际禅林",
-        "neighborhood": "Hang Dong",
-        "date": "2026-12-08",
-        "time": "9:30 AM - 11:30 AM",
-        "category": "Soul",
-        "type": "soul",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "Step-by-Step Buddhist Study: Taster Class · 次第学佛体验课 is a slower-paced gathering for mind and spirit at 清迈真际禅林 in Hang Dong. It starts at 9:30 AM on Tuesday 8 December. Hosted by Chiang Mai Mindfulpeace Academy. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/mindfulpeace-cm/events/317641472/",
-        "mapsUrl": "https://maps.google.com/?q=%E6%B8%85%E8%BF%88%E7%9C%9F%E9%99%85%E7%A6%85%E6%9E%97+Chiang+Mai",
-        "tags": [
-            "buddhis"
-        ],
-        "imageUrl": "./assets/images/opt/soul-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "high-intensity-circuit-training-social-c-2edb5c-2026-12-08",
-        "title": "High-Intensity Circuit Training & Social Chat @ Decathlon",
-        "venue": "Decathlon Chiang Mai",
-        "neighborhood": "Chiang Mai",
-        "date": "2026-12-08",
-        "time": "11:00 AM - 1:00 PM",
-        "category": "Workouts",
-        "type": "workout",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "High-Intensity Circuit Training & Social Chat @ Decathlon is a get-moving session at Decathlon Chiang Mai. It starts at 11:00 AM on Tuesday 8 December. Hosted by HIIT CNX. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/hiit-cnx/events/317668273/",
-        "mapsUrl": "https://maps.google.com/?q=Decathlon+Chiang+Mai+Chiang+Mai",
-        "tags": [
-            "circuit-training"
-        ],
-        "imageUrl": "./assets/images/opt/workout-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "mother-is-god-silent-hill-the-unspoken-s-472553-2026-12-08",
-        "title": "Mother Is God: Silent Hill & The Unspoken Sacrifices of Womanhood",
-        "venue": "Hideaway cafe and restaurant",
-        "neighborhood": "Chiang Mai",
-        "date": "2026-12-08",
-        "time": "12:00 PM - 2:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "Mother Is God: Silent Hill & The Unspoken Sacrifices of Womanhood is a relaxed social meet-up at Hideaway cafe and restaurant. It starts at 12:00 PM on Tuesday 8 December. Hosted by Socrates Café - Chiang Mai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/socrates-cafe-chiang-mai/events/317238193/",
-        "mapsUrl": "https://maps.google.com/?q=Hideaway+cafe+and+restaurant+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "sleep-better-the-tcm-way-sleep-week-9b0f1d-2026-12-08",
-        "title": "Sleep Better, the TCM Way | Sleep Week",
-        "venue": "4Seas Nimman Coliving Coworking Space",
-        "neighborhood": "Nimman",
-        "date": "2026-12-08",
-        "time": "1:00 PM - 3:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "Sleep Better, the TCM Way | Sleep Week is an easy way to meet people in town at 4Seas Nimman Coliving Coworking Space. It starts at 1:00 PM on Tuesday 8 December. Hosted by Zuzalu Longevity Chiang Mai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/zuzalu-longevity-chiang-mai/events/317688550/",
-        "mapsUrl": "https://maps.google.com/?q=4Seas+Nimman+Coliving+Coworking+Space+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "what-actually-happens-when-you-sleep-und-52abaf-2026-12-08",
-        "title": "What Actually Happens When You Sleep? Understanding Sleep Stages",
-        "venue": "4Seas Nimman Coliving Coworking Space",
-        "neighborhood": "Nimman",
-        "date": "2026-12-08",
-        "time": "4:00 PM - 5:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "What Actually Happens When You Sleep? Understanding Sleep Stages is an easy way to meet people in town at 4Seas Nimman Coliving Coworking Space. It starts at 4:00 PM on Tuesday 8 December. Hosted by Zuzalu Longevity Chiang Mai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/zuzalu-longevity-chiang-mai/events/317699601/",
-        "mapsUrl": "https://maps.google.com/?q=4Seas+Nimman+Coliving+Coworking+Space+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "dune-days-tuesdays-ba3092-2026-12-08",
-        "title": "Dune Days Tuesdays",
-        "venue": "Game Tree Cafe",
-        "neighborhood": "Nimman",
-        "date": "2026-12-08",
-        "time": "6:00 PM - 11:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "Dune Days Tuesdays is a relaxed social meet-up at Game Tree Cafe in Nimman. It starts at 6:00 PM on Tuesday 8 December. Hosted by Chiang Mai Professionals, Expats, and Digital Nomads. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/chiang-mai-professionals-expats-and-digital-nomads/events/317480097/",
-        "mapsUrl": "https://maps.google.com/?q=Game+Tree+Cafe+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "heartspace-every-other-tuesday-an-evenin-c2632d-2026-12-08",
-        "title": "HeartSpace — every other Tuesday, an evening in presence & connection",
-        "venue": "Zuzalu Library",
-        "neighborhood": "Nimman",
-        "date": "2026-12-08",
-        "time": "6:00 PM - 8:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "HeartSpace — every other Tuesday, an evening in presence & connection is an easy way to meet people in town at Zuzalu Library in Nimman. It starts at 6:00 PM on Tuesday 8 December. Hosted by HeartSpace Chiang Mai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/heartspace-chiang-mai/events/317653468/",
-        "mapsUrl": "https://maps.google.com/?q=Zuzalu+Library+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "spiritual-bypassing-when-letting-go-is-j-a2cc6c-2026-12-08",
-        "title": "Spiritual Bypassing: When \"Letting Go\" Is Just Running Away",
-        "venue": "Downtown Vegan Garden",
-        "neighborhood": "Old City",
-        "date": "2026-12-08",
-        "time": "6:15 PM - 8:00 PM",
-        "category": "Soul",
-        "type": "soul",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "Spiritual Bypassing: When \"Letting Go\" Is Just Running Away is a quiet, reflective session at Downtown Vegan Garden in Old City. It starts at 6:15 PM on Tuesday 8 December. Hosted by Let's Talk Spirituality. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/meetup-group-uljznunf/events/317712859/",
-        "mapsUrl": "https://maps.google.com/?q=Downtown+Vegan+Garden+Chiang+Mai",
-        "tags": [
-            "spiritual"
-        ],
-        "imageUrl": "./assets/images/opt/workout-960.jpg",
-        "source": "meetup"
-    },
-    {
         "id": "live-bands-at-the-riverside-24a920-2026-12-08",
         "title": "Live Bands at The Riverside",
         "venue": "The Riverside Bar & Restaurant",
@@ -408,7 +71,7 @@
         "category": "Live Music",
         "type": "music",
         "is_free": true,
-        "timeStatus": "Tomorrow",
+        "timeStatus": "Tonight",
         "description": "Cover bands play nightly on both sides of the road at this long-standing spot on the Ping River. It starts at 8:00 PM on Tuesday 8 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "https://riverside1984.com/",
         "mapsUrl": "https://maps.google.com/?q=The+Riverside+Bar+%26+Restaurant+Chiang+Mai",
@@ -431,7 +94,7 @@
         "category": "Live Music",
         "type": "music",
         "is_free": true,
-        "timeStatus": "Tomorrow",
+        "timeStatus": "Tonight",
         "description": "The long-running open jam where visiting and local musicians sit in together. It starts at 8:30 PM on Tuesday 8 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "https://www.facebook.com/northgate.jazzcoop",
         "mapsUrl": "https://maps.google.com/?q=North+Gate+Jazz+Co-Op+Chiang+Mai",
@@ -455,7 +118,7 @@
         "category": "Live Music",
         "type": "music",
         "is_free": true,
-        "timeStatus": "Tomorrow",
+        "timeStatus": "Tonight",
         "description": "An upstairs open-air bar in the Night Bazaar where the house band plays blues and rock late into the evening. It starts at 9:30 PM on Tuesday 8 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "",
         "mapsUrl": "https://maps.google.com/?q=Boy+Blues+Bar+%28Kalare+Night+Bazaar%29+Chiang+Mai",
@@ -469,6 +132,26 @@
         "lng": 99.0003
     },
     {
+        "id": "morning-light-evening-darkness-375add-2026-12-09",
+        "title": "Morning Light, Evening Darkness",
+        "venue": "4Seas Nimman Coliving Coworking Space",
+        "neighborhood": "Nimman",
+        "date": "2026-12-09",
+        "time": "7:00 AM - 8:00 AM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "Morning Light, Evening Darkness is an easy way to meet people in town at 4Seas Nimman Coliving Coworking Space. It starts at 7:00 AM on Wednesday 9 December. Hosted by Zuzalu Longevity Chiang Mai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/zuzalu-longevity-chiang-mai/events/317725094/",
+        "mapsUrl": "https://maps.google.com/?q=4Seas+Nimman+Coliving+Coworking+Space+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
+        "source": "meetup"
+    },
+    {
         "id": "free-yoga-in-the-park-122ddf-2026-12-09",
         "title": "Free Yoga in the Park",
         "venue": "Nong Buak Haad Park",
@@ -478,7 +161,7 @@
         "category": "Workouts",
         "type": "workout",
         "is_free": true,
-        "timeStatus": "Upcoming",
+        "timeStatus": "Tomorrow",
         "description": "Volunteer teachers lead a donation-free morning class on the grass; bring a mat or rent one at the gate. It starts at 9:00 AM on Wednesday 9 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "",
         "mapsUrl": "https://maps.google.com/?q=Nong+Buak+Haad+Park+Chiang+Mai",
@@ -492,6 +175,66 @@
         "lng": 98.9793
     },
     {
+        "id": "guided-meditation-and-student-questions-0994b0-2026-12-09",
+        "title": "Guided Meditation and Student Questions at Wat Tung Yu",
+        "venue": "Wat Tung Yu",
+        "neighborhood": "Old City",
+        "date": "2026-12-09",
+        "time": "9:00 AM - 10:30 AM",
+        "category": "Soul",
+        "type": "soul",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "Guided Meditation and Student Questions at Wat Tung Yu is a slower-paced gathering for mind and spirit at Wat Tung Yu in Old City. It starts at 9:00 AM on Wednesday 9 December. Hosted by Chiang Mai Meditation & Buddhist Study Community. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/chiang-mai-meditation-buddhist-study-community/events/317682655/",
+        "mapsUrl": "https://maps.google.com/?q=Wat+Tung+Yu+Chiang+Mai",
+        "tags": [
+            "meditation"
+        ],
+        "imageUrl": "./assets/images/opt/soul-960.jpg",
+        "source": "meetup"
+    },
+    {
+        "id": "the-best-thai-cooking-class-in-chiang-ma-827b19-2026-12-09",
+        "title": "The Best Thai Cooking Class in Chiang Mai (Half-Day)",
+        "venue": "Chiang Mai (see listing)",
+        "neighborhood": "Chiang Mai",
+        "date": "2026-12-09",
+        "time": "9:00 AM - 1:30 PM",
+        "category": "Courses",
+        "type": "courses",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "The Best Thai Cooking Class in Chiang Mai (Half-Day) is a talk-and-learn session in Chiang Mai. It starts at 9:00 AM on Wednesday 9 December. Hosted by Things to Do & Tours in South East Asia. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/things-to-do-tours-in-south-east-asia/events/317682700/",
+        "mapsUrl": "https://maps.google.com/?q=Chiang+Mai",
+        "tags": [
+            "class"
+        ],
+        "imageUrl": "./assets/images/opt/courses-960.jpg",
+        "source": "meetup"
+    },
+    {
+        "id": "mindful-sutra-copying-562a75-2026-12-09",
+        "title": "正念抄经 · Mindful Sutra Copying",
+        "venue": "清迈真际禅林",
+        "neighborhood": "Hang Dong",
+        "date": "2026-12-09",
+        "time": "9:30 AM - 11:30 AM",
+        "category": "Soul",
+        "type": "soul",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "正念抄经 · Mindful Sutra Copying is a quiet, reflective session at 清迈真际禅林 in Hang Dong. It starts at 9:30 AM on Wednesday 9 December. Hosted by Chiang Mai Mindfulpeace Academy. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/mindfulpeace-cm/events/317712219/",
+        "mapsUrl": "https://maps.google.com/?q=%E6%B8%85%E8%BF%88%E7%9C%9F%E9%99%85%E7%A6%85%E6%9E%97+Chiang+Mai",
+        "tags": [
+            "mindful"
+        ],
+        "imageUrl": "./assets/images/opt/soul-960.jpg",
+        "source": "meetup"
+    },
+    {
         "id": "sketch-club-attika-studio-f7b8a6-2026-12-09",
         "title": "Sketch Club @Attika Studio",
         "venue": "attika studio Café & Workshop",
@@ -501,7 +244,7 @@
         "category": "Culture",
         "type": "culture",
         "is_free": false,
-        "timeStatus": "Upcoming",
+        "timeStatus": "Tomorrow",
         "description": "Sketch Club @Attika Studio is a cultural event at attika studio Café & Workshop in Riverside. It starts at 3:00 PM on Wednesday 9 December. Hosted by Attika Studio Chiangmai. Check the listing for cost and booking.",
         "link": "https://www.meetup.com/attika-studio-chiangmai/events/317425270/",
         "mapsUrl": "https://maps.google.com/?q=attika+studio+Caf%C3%A9+%26+Workshop+Chiang+Mai",
@@ -509,6 +252,26 @@
             "sketch"
         ],
         "imageUrl": "./assets/images/opt/culture-960.jpg",
+        "source": "meetup"
+    },
+    {
+        "id": "practical-philosophy-meetup-chiang-mai-c4def7-2026-12-09",
+        "title": "Practical Philosophy Meetup Chiang Mai",
+        "venue": "Buak Haad Public Park",
+        "neighborhood": "Old City",
+        "date": "2026-12-09",
+        "time": "3:30 PM - 5:30 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "Practical Philosophy Meetup Chiang Mai is an easy way to meet people in town at Buak Haad Public Park in Old City. It starts at 3:30 PM on Wednesday 9 December. Hosted by Practical Philosophy 🇹🇭 Chiang Mai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/practical-philosophy-chiang-mai/events/317684956/",
+        "mapsUrl": "https://maps.google.com/?q=Buak+Haad+Public+Park+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
         "source": "meetup"
     },
     {
@@ -521,7 +284,7 @@
         "category": "Language & Social",
         "type": "language",
         "is_free": false,
-        "timeStatus": "Upcoming",
+        "timeStatus": "Tomorrow",
         "description": "Chiang Mai Kayaking Meetup #306: (5 - 7pm) is a relaxed social meet-up at Chiang Mai Kayaking Center at Fah Ham temple's pier in Riverside. It starts at 5:00 PM on Wednesday 9 December. Check the listing for cost and booking.",
         "link": "https://www.meetup.com/chiang-mai-kayaking-meetup/events/317697727/",
         "mapsUrl": "https://maps.google.com/?q=Chiang+Mai+Kayaking+Center+at+Fah+Ham+temple%27s+pier+Chiang+Mai",
@@ -529,6 +292,26 @@
             "meetup"
         ],
         "imageUrl": "./assets/images/opt/community-960.jpg",
+        "source": "meetup"
+    },
+    {
+        "id": "loose-leaf-playground-writing-x-poetry-c-ebe4d1-2026-12-09",
+        "title": "Loose-Leaf Playground Writing X Poetry Club",
+        "venue": "rare finds bookstore & cafe",
+        "neighborhood": "Chiang Mai",
+        "date": "2026-12-09",
+        "time": "5:00 PM - 7:00 PM",
+        "category": "Culture",
+        "type": "culture",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "Loose-Leaf Playground Writing X Poetry Club is a cultural event at rare finds bookstore & cafe. It starts at 5:00 PM on Wednesday 9 December. Hosted by Chiang Mai Professionals, Expats, and Digital Nomads. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/chiang-mai-professionals-expats-and-digital-nomads/events/317685614/",
+        "mapsUrl": "https://maps.google.com/?q=rare+finds+bookstore+%26+cafe+Chiang+Mai",
+        "tags": [
+            "poetry"
+        ],
+        "imageUrl": "./assets/images/opt/culture-960.jpg",
         "source": "meetup"
     },
     {
@@ -541,7 +324,7 @@
         "category": "Soul",
         "type": "soul",
         "is_free": true,
-        "timeStatus": "Upcoming",
+        "timeStatus": "Tomorrow",
         "description": "Monks from the Buddhist university sit down with visitors for open conversation about monastic life and practice. It starts at 5:00 PM on Wednesday 9 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "",
         "mapsUrl": "https://maps.google.com/?q=Wat+Suan+Dok+Chiang+Mai",
@@ -564,7 +347,7 @@
         "category": "Courses",
         "type": "courses",
         "is_free": false,
-        "timeStatus": "Upcoming",
+        "timeStatus": "Tomorrow",
         "description": "AI Business Focused Weekly Chiang Mai is a hands-on session for learning something new at 4Seas Nimman. It starts at 6:00 PM on Wednesday 9 December. Hosted by AI Engineers in Thailand. Check the listing for cost and booking.",
         "link": "https://www.meetup.com/coding-in-bangkok/events/317324494/",
         "mapsUrl": "https://maps.google.com/?q=4Seas+Nimman+Chiang+Mai",
@@ -585,7 +368,7 @@
         "category": "Live Music",
         "type": "music",
         "is_free": false,
-        "timeStatus": "Upcoming",
+        "timeStatus": "Tomorrow",
         "description": "Beginner Handpan Workshop - Chiang Mai is an evening of live sets in Chiang Mai. It starts at 6:00 PM on Wednesday 9 December. Hosted by 🥁 Beginner Handpan Workshop – Chiang Mai. Check the listing for cost and booking.",
         "link": "https://www.meetup.com/beginner-handpan-workshop-chiang-mai/events/317496383/",
         "mapsUrl": "https://maps.google.com/?q=Chiang+Mai",
@@ -593,6 +376,26 @@
             "handpan"
         ],
         "imageUrl": "./assets/images/opt/music-960.jpg",
+        "source": "meetup"
+    },
+    {
+        "id": "chiang-mai-chess-958ea8-2026-12-09",
+        "title": "Chiang Mai Chess",
+        "venue": "Yellow Coworking Space (Co-working)",
+        "neighborhood": "Nimman",
+        "date": "2026-12-09",
+        "time": "6:00 PM - 9:00 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "Chiang Mai Chess is an easy way to meet people in town at Yellow Coworking Space (Co-working) in Nimman. It starts at 6:00 PM on Wednesday 9 December. Hosted by Chiang Mai Chess Group. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/chiang-mai-chess-group/events/317686170/",
+        "mapsUrl": "https://maps.google.com/?q=Yellow+Coworking+Space+%28Co-working%29+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
         "source": "meetup"
     },
     {
@@ -605,7 +408,7 @@
         "category": "Live Music",
         "type": "music",
         "is_free": true,
-        "timeStatus": "Upcoming",
+        "timeStatus": "Tomorrow",
         "description": "Cover bands play nightly on both sides of the road at this long-standing spot on the Ping River. It starts at 8:00 PM on Wednesday 9 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "https://riverside1984.com/",
         "mapsUrl": "https://maps.google.com/?q=The+Riverside+Bar+%26+Restaurant+Chiang+Mai",
@@ -628,7 +431,7 @@
         "category": "Live Music",
         "type": "music",
         "is_free": true,
-        "timeStatus": "Upcoming",
+        "timeStatus": "Tomorrow",
         "description": "Chiang Mai's best-known jazz room hosts a different band most nights, with the crowd spilling onto the pavement by Chang Phueak Gate. It starts at 8:30 PM on Wednesday 9 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "https://www.facebook.com/northgate.jazzcoop",
         "mapsUrl": "https://maps.google.com/?q=North+Gate+Jazz+Co-Op+Chiang+Mai",
@@ -651,7 +454,7 @@
         "category": "Live Music",
         "type": "music",
         "is_free": true,
-        "timeStatus": "Upcoming",
+        "timeStatus": "Tomorrow",
         "description": "An upstairs open-air bar in the Night Bazaar where the house band plays blues and rock late into the evening. It starts at 9:30 PM on Wednesday 9 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
         "link": "",
         "mapsUrl": "https://maps.google.com/?q=Boy+Blues+Bar+%28Kalare+Night+Bazaar%29+Chiang+Mai",
@@ -759,7 +562,7 @@
         "type": "language",
         "is_free": false,
         "timeStatus": "Upcoming",
-        "description": "Do We Own Things, or Do They Own Us is a relaxed social meet-up in Chiang Mai. It starts at 6:00 PM on Thursday 10 December. Hosted by Beyond Small Talks Chiang Mai. Check the listing for cost and booking.",
+        "description": "Do We Own Things, or Do They Own Us is a relaxed social meet-up in Chiang Mai. It starts at 6:00 PM on Thursday 10 December. Hosted by Beyond Small Talk Chiang Mai. Check the listing for cost and booking.",
         "link": "https://www.meetup.com/meetup-group-cadpaxaq/events/317537356/",
         "mapsUrl": "https://maps.google.com/?q=Chiang+Mai",
         "tags": [
@@ -899,26 +702,6 @@
         "source": "recurring",
         "lat": 18.782,
         "lng": 98.9793
-    },
-    {
-        "id": "learning-trip-potent-functional-mushroom-aa3419-2026-12-11",
-        "title": "Learning trip: Potent, Functional Mushrooms | Sleep Week",
-        "venue": "POTENT: Mushroom Tea house",
-        "neighborhood": "Chiang Mai",
-        "date": "2026-12-11",
-        "time": "9:00 AM - 12:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "This Weekend",
-        "description": "Learning trip: Potent, Functional Mushrooms | Sleep Week is a relaxed social meet-up at POTENT: Mushroom Tea house. It starts at 9:00 AM on Friday 11 December. Hosted by Zuzalu Longevity Chiang Mai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/zuzalu-longevity-chiang-mai/events/317724700/",
-        "mapsUrl": "https://maps.google.com/?q=POTENT%3A+Mushroom+Tea+house+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
     },
     {
         "id": "kalm-village-craft-galleries-2bd1d3-2026-12-11",
@@ -1070,43 +853,23 @@
         "source": "meetup"
     },
     {
-        "id": "new-gamers-night-11aae2-2026-12-11",
-        "title": "New Gamers Night",
-        "venue": "Game Tree Cafe",
-        "neighborhood": "Nimman",
+        "id": "nomad-summit-meetup-6601a7-2026-12-11",
+        "title": "Nomad (Summit) Meetup",
+        "venue": "SALT & FIRE Rooftop Bar",
+        "neighborhood": "Old City",
         "date": "2026-12-11",
-        "time": "6:00 PM - 11:00 PM",
+        "time": "7:00 PM - 9:00 PM",
         "category": "Language & Social",
         "type": "language",
         "is_free": false,
         "timeStatus": "This Weekend",
-        "description": "New Gamers Night is an easy way to meet people in town at Game Tree Cafe in Nimman. It starts at 6:00 PM on Friday 11 December. Hosted by Chiang Mai Professionals, Expats, and Digital Nomads. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/chiang-mai-professionals-expats-and-digital-nomads/events/317712889/",
-        "mapsUrl": "https://maps.google.com/?q=Game+Tree+Cafe+Chiang+Mai",
+        "description": "Nomad (Summit) Meetup is an easy way to meet people in town at SALT & FIRE Rooftop Bar in Old City. It starts at 7:00 PM on Friday 11 December. Hosted by Digital Nomads Chiang Mai by NOMADS SUMMIT. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/nomadsummit/events/317722724/",
+        "mapsUrl": "https://maps.google.com/?q=SALT+%26+FIRE+Rooftop+Bar+Chiang+Mai",
         "tags": [
             "meetup"
         ],
         "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "temple-game-fun-night-wat-tung-yu-7a0d82-2026-12-11",
-        "title": "Temple Game Fun Night @ Wat Tung Yu",
-        "venue": "Wat Tung Yu",
-        "neighborhood": "Old City",
-        "date": "2026-12-11",
-        "time": "6:00 PM - 8:00 PM",
-        "category": "Culture",
-        "type": "culture",
-        "is_free": false,
-        "timeStatus": "This Weekend",
-        "description": "Temple Game Fun Night @ Wat Tung Yu is an arts and culture outing at Wat Tung Yu in Old City. It starts at 6:00 PM on Friday 11 December. Hosted by Chiang Mai Meditation & Buddhist Study Community. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/chiang-mai-meditation-buddhist-study-community/events/317524710/",
-        "mapsUrl": "https://maps.google.com/?q=Wat+Tung+Yu+Chiang+Mai",
-        "tags": [
-            "temple"
-        ],
-        "imageUrl": "./assets/images/opt/soul-960.jpg",
         "source": "meetup"
     },
     {
@@ -1613,6 +1376,46 @@
         "source": "recurring"
     },
     {
+        "id": "every-other-sunday-brunch-with-fran-at-h-902800-2026-12-13",
+        "title": "Every other Sunday Brunch with Fran at Haus 224",
+        "venue": "The Haus 224",
+        "neighborhood": "Old City",
+        "date": "2026-12-13",
+        "time": "11:30 AM - 1:30 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "This Weekend",
+        "description": "Every other Sunday Brunch with Fran at Haus 224 is an easy way to meet people in town at The Haus 224 in Old City. It starts at 11:30 AM on Sunday 13 December. Hosted by Beyond Small Talk Chiang Mai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/meetup-group-cadpaxaq/events/316943694/",
+        "mapsUrl": "https://maps.google.com/?q=The+Haus+224+Chiang+Mai",
+        "tags": [
+            "brunch"
+        ],
+        "imageUrl": "./assets/images/opt/night-out-960.jpg",
+        "source": "meetup"
+    },
+    {
+        "id": "weekend-brunch-by-nomads-chiang-mai-buil-0cca1c-2026-12-13",
+        "title": "Weekend Brunch by Nomads Chiang Mai – Built by Community",
+        "venue": "Panmai Coffee Botanic Bistro พันธุ์ไม้คอฟฟี่โบทานิคบิสโตร",
+        "neighborhood": "Hang Dong",
+        "date": "2026-12-13",
+        "time": "11:30 AM - 1:30 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "This Weekend",
+        "description": "Weekend Brunch by Nomads Chiang Mai – Built by Community is a relaxed social meet-up at Panmai Coffee Botanic Bistro พันธุ์ไม้คอฟฟี่โบทานิคบิสโตร in Hang Dong. It starts at 11:30 AM on Sunday 13 December. Hosted by Chiang Mai Professionals, Expats, and Digital Nomads. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/chiang-mai-professionals-expats-and-digital-nomads/events/317732071/",
+        "mapsUrl": "https://maps.google.com/?q=Panmai+Coffee+Botanic+Bistro+%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B8%B8%E0%B9%8C%E0%B9%84%E0%B8%A1%E0%B9%89%E0%B8%84%E0%B8%AD%E0%B8%9F%E0%B8%9F%E0%B8%B5%E0%B9%88%E0%B9%82%E0%B8%9A%E0%B8%97%E0%B8%B2%E0%B8%99%E0%B8%B4%E0%B8%84%E0%B8%9A%E0%B8%B4%E0%B8%AA%E0%B9%82%E0%B8%95%E0%B8%A3+Chiang+Mai",
+        "tags": [
+            "brunch"
+        ],
+        "imageUrl": "./assets/images/opt/night-out-960.jpg",
+        "source": "meetup"
+    },
+    {
         "id": "one-nimman-white-market-c130bd-2026-12-13",
         "title": "One Nimman White Market",
         "venue": "One Nimman",
@@ -1692,7 +1495,7 @@
         "type": "workout",
         "is_free": false,
         "timeStatus": "This Weekend",
-        "description": "Sunday Sunset Walk & Connect at CMU is an active meet-up at Chiang Mai University in Nimman. It starts at 5:00 PM on Sunday 13 December. Hosted by Beyond Small Talks Chiang Mai. Check the listing for cost and booking.",
+        "description": "Sunday Sunset Walk & Connect at CMU is an active meet-up at Chiang Mai University in Nimman. It starts at 5:00 PM on Sunday 13 December. Hosted by Beyond Small Talk Chiang Mai. Check the listing for cost and booking.",
         "link": "https://www.meetup.com/meetup-group-cadpaxaq/events/316943697/",
         "mapsUrl": "https://maps.google.com/?q=Chiang+Mai+University+Chiang+Mai",
         "tags": [
@@ -1854,6 +1657,26 @@
         ],
         "imageUrl": "./assets/images/opt/community-960.jpg",
         "source": "luma"
+    },
+    {
+        "id": "the-art-of-beginning-again-a-live-talk-r-11c779-2026-12-14",
+        "title": "The Art of Beginning Again - A Live Talk & Reflective Experience",
+        "venue": "4Seas Nimman Coliving Coworking Space",
+        "neighborhood": "Nimman",
+        "date": "2026-12-14",
+        "time": "6:00 PM - 7:30 PM",
+        "category": "Culture",
+        "type": "culture",
+        "is_free": false,
+        "timeStatus": "Upcoming",
+        "description": "The Art of Beginning Again - A Live Talk & Reflective Experience is an arts and culture outing at 4Seas Nimman Coliving Coworking Space. It starts at 6:00 PM on Monday 14 December. Hosted by The Gathering I Chiang Mai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/the-gathering-i-chiang-mai/events/317449005/",
+        "mapsUrl": "https://maps.google.com/?q=4Seas+Nimman+Coliving+Coworking+Space+Chiang+Mai",
+        "tags": [
+            "art"
+        ],
+        "imageUrl": "./assets/images/opt/culture-960.jpg",
+        "source": "meetup"
     },
     {
         "id": "live-bands-at-the-riverside-af689d-2026-12-14",
@@ -2237,6 +2060,26 @@
         ],
         "imageUrl": "./assets/images/opt/culture-960.jpg",
         "source": "recurring"
+    },
+    {
+        "id": "new-in-town-meetup-welcome-to-chiang-mai-d43349-2026-12-17",
+        "title": "New In Town Meetup: Welcome to Chiang Mai!",
+        "venue": "SHINE ON – Social Bar & Restaurant",
+        "neighborhood": "Nimman",
+        "date": "2026-12-17",
+        "time": "6:00 PM - 11:00 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "Upcoming",
+        "description": "New In Town Meetup: Welcome to Chiang Mai is an easy way to meet people in town at SHINE ON – Social Bar & Restaurant in Nimman. It starts at 6:00 PM on Thursday 17 December. Hosted by Make New Friends in Chiang Mai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/makenewfriendsinchiangmai/events/317733229/",
+        "mapsUrl": "https://maps.google.com/?q=SHINE+ON+%E2%80%93+Social+Bar+%26+Restaurant+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
+        "source": "meetup"
     },
     {
         "id": "live-bands-at-the-riverside-992c27-2026-12-17",
@@ -4209,6 +4052,120 @@
         "mapsUrl": "https://maps.google.com/?q=Boy+Blues+Bar+%28Kalare+Night+Bazaar%29+Chiang+Mai",
         "tags": [
             "open-mic",
+            "blues",
+            "weekly"
+        ],
+        "imageUrl": "./assets/images/opt/music-960.jpg",
+        "source": "recurring",
+        "lat": 18.7853,
+        "lng": 99.0003
+    },
+    {
+        "id": "free-yoga-in-the-park-aa7ef1-2026-12-29",
+        "title": "Free Yoga in the Park",
+        "venue": "Nong Buak Haad Park",
+        "neighborhood": "Old City",
+        "date": "2026-12-29",
+        "time": "9:00 AM",
+        "category": "Workouts",
+        "type": "workout",
+        "is_free": true,
+        "timeStatus": "Upcoming",
+        "description": "Volunteer teachers lead a donation-free morning class on the grass; bring a mat or rent one at the gate. It starts at 9:00 AM on Tuesday 29 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
+        "link": "",
+        "mapsUrl": "https://maps.google.com/?q=Nong+Buak+Haad+Park+Chiang+Mai",
+        "tags": [
+            "yoga",
+            "weekly"
+        ],
+        "imageUrl": "./assets/images/opt/yoga_park-960.jpg",
+        "source": "recurring",
+        "lat": 18.782,
+        "lng": 98.9793
+    },
+    {
+        "id": "kalm-village-craft-galleries-3cfeeb-2026-12-29",
+        "title": "Kalm Village Craft Galleries",
+        "venue": "Kalm Village",
+        "neighborhood": "Old City",
+        "date": "2026-12-29",
+        "time": "9:30 AM - 6:30 PM",
+        "category": "Culture",
+        "type": "culture",
+        "is_free": true,
+        "timeStatus": "Upcoming",
+        "description": "A quiet compound of textile and craft galleries, a library and courtyards inside the Old City. It starts at 9:30 AM on Tuesday 29 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
+        "link": "https://www.kalmvillage.com/",
+        "mapsUrl": "https://maps.google.com/?q=Kalm+Village+Chiang+Mai",
+        "tags": [
+            "art-exhibition",
+            "weekly"
+        ],
+        "imageUrl": "./assets/images/opt/culture-960.jpg",
+        "source": "recurring"
+    },
+    {
+        "id": "live-bands-at-the-riverside-03a4c3-2026-12-29",
+        "title": "Live Bands at The Riverside",
+        "venue": "The Riverside Bar & Restaurant",
+        "neighborhood": "Riverside",
+        "date": "2026-12-29",
+        "time": "8:00 PM",
+        "category": "Live Music",
+        "type": "music",
+        "is_free": true,
+        "timeStatus": "Upcoming",
+        "description": "Cover bands play nightly on both sides of the road at this long-standing spot on the Ping River. It starts at 8:00 PM on Tuesday 29 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
+        "link": "https://riverside1984.com/",
+        "mapsUrl": "https://maps.google.com/?q=The+Riverside+Bar+%26+Restaurant+Chiang+Mai",
+        "tags": [
+            "live-band",
+            "weekly"
+        ],
+        "imageUrl": "./assets/images/opt/live_music-960.jpg",
+        "source": "recurring",
+        "lat": 18.7907,
+        "lng": 99.0035
+    },
+    {
+        "id": "tuesday-jam-session-at-north-gate-d3b65e-2026-12-29",
+        "title": "Tuesday Jam Session at North Gate",
+        "venue": "North Gate Jazz Co-Op",
+        "neighborhood": "Old City",
+        "date": "2026-12-29",
+        "time": "8:30 PM",
+        "category": "Live Music",
+        "type": "music",
+        "is_free": true,
+        "timeStatus": "Upcoming",
+        "description": "The long-running open jam where visiting and local musicians sit in together. It starts at 8:30 PM on Tuesday 29 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
+        "link": "https://www.facebook.com/northgate.jazzcoop",
+        "mapsUrl": "https://maps.google.com/?q=North+Gate+Jazz+Co-Op+Chiang+Mai",
+        "tags": [
+            "jam-session",
+            "jazz",
+            "weekly"
+        ],
+        "imageUrl": "./assets/images/opt/live_music-960.jpg",
+        "source": "recurring",
+        "lat": 18.7955,
+        "lng": 98.9866
+    },
+    {
+        "id": "blues-night-at-boy-blues-bar-e996b3-2026-12-29",
+        "title": "Blues Night at Boy Blues Bar",
+        "venue": "Boy Blues Bar (Kalare Night Bazaar)",
+        "neighborhood": "Riverside",
+        "date": "2026-12-29",
+        "time": "9:30 PM",
+        "category": "Live Music",
+        "type": "music",
+        "is_free": true,
+        "timeStatus": "Upcoming",
+        "description": "An upstairs open-air bar in the Night Bazaar where the house band plays blues and rock late into the evening. It starts at 9:30 PM on Tuesday 29 December. Free to join. A regular fixture, so confirm times with the venue before you go.",
+        "link": "",
+        "mapsUrl": "https://maps.google.com/?q=Boy+Blues+Bar+%28Kalare+Night+Bazaar%29+Chiang+Mai",
+        "tags": [
             "blues",
             "weekly"
         ],
