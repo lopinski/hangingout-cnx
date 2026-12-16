@@ -63,46 +63,6 @@
         "lng": 98.98419
     },
     {
-        "id": "sketch-club-attika-studio-625b0e-2026-12-16",
-        "title": "Sketch Club @Attika Studio",
-        "venue": "attika studio Café & Workshop",
-        "neighborhood": "Riverside",
-        "date": "2026-12-16",
-        "time": "3:00 PM - 5:00 PM",
-        "category": "Culture",
-        "type": "culture",
-        "is_free": false,
-        "timeStatus": "Tonight",
-        "description": "Sketch Club @Attika Studio is a cultural event at attika studio Café & Workshop in Riverside. It starts at 3:00 PM on Wednesday 16 December. Hosted by Attika Studio Chiangmai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/attika-studio-chiangmai/events/317745480/",
-        "mapsUrl": "https://maps.google.com/?q=attika+studio+Caf%C3%A9+%26+Workshop+Chiang+Mai",
-        "tags": [
-            "sketch"
-        ],
-        "imageUrl": "./assets/images/opt/culture-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "practical-philosophy-meetup-chiang-mai-b377a6-2026-12-16",
-        "title": "Practical Philosophy Meetup Chiang Mai",
-        "venue": "Buak Haad Public Park",
-        "neighborhood": "Old City",
-        "date": "2026-12-16",
-        "time": "3:30 PM - 5:30 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tonight",
-        "description": "Practical Philosophy Meetup Chiang Mai is an easy way to meet people in town at Buak Haad Public Park in Old City. It starts at 3:30 PM on Wednesday 16 December. Hosted by Practical Philosophy 🇹🇭 Chiang Mai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/practical-philosophy-chiang-mai/events/317697511/",
-        "mapsUrl": "https://maps.google.com/?q=Buak+Haad+Public+Park+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
         "id": "monk-chat-at-wat-suan-dok-da1cac-2026-12-16",
         "title": "Monk Chat at Wat Suan Dok",
         "venue": "Wat Suan Dok",
@@ -126,66 +86,6 @@
         "lng": 98.9677
     },
     {
-        "id": "chiang-mai-chess-a9fdf0-2026-12-16",
-        "title": "Chiang Mai Chess",
-        "venue": "Yellow Coworking Space (Co-working)",
-        "neighborhood": "Nimman",
-        "date": "2026-12-16",
-        "time": "6:00 PM - 9:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tonight",
-        "description": "Chiang Mai Chess is an easy way to meet people in town at Yellow Coworking Space (Co-working) in Nimman. It starts at 6:00 PM on Wednesday 16 December. Hosted by Chiang Mai Chess Group. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/chiang-mai-chess-group/events/317774048/",
-        "mapsUrl": "https://maps.google.com/?q=Yellow+Coworking+Space+%28Co-working%29+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "the-price-of-a-full-plate-979330-2026-12-16",
-        "title": "The Price of a Full Plate",
-        "venue": "4Seas Nimman",
-        "neighborhood": "Nimman",
-        "date": "2026-12-16",
-        "time": "6:00 PM - 8:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tonight",
-        "description": "The Price of a Full Plate is a relaxed social meet-up at 4Seas Nimman. It starts at 6:00 PM on Wednesday 16 December. Hosted by Questions That Matter. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/questionsthatmatter/events/317669356/",
-        "mapsUrl": "https://maps.google.com/?q=4Seas+Nimman+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "wednesday-social-night-digital-nomads-d7266e-2026-12-16",
-        "title": "Wednesday Social Night - Digital nomads",
-        "venue": "Spice Garden",
-        "neighborhood": "Old City",
-        "date": "2026-12-16",
-        "time": "7:00 PM - 11:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tonight",
-        "description": "Wednesday Social Night - Digital nomads is a relaxed social meet-up at Spice Garden in Old City. It starts at 7:00 PM on Wednesday 16 December. Hosted by Social Nights Chiang Mai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/social-nights-chiang-mai/events/317785234/",
-        "mapsUrl": "https://maps.google.com/?q=Spice+Garden+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
         "id": "live-bands-at-the-riverside-30e90d-2026-12-16",
         "title": "Live Bands at The Riverside",
         "venue": "The Riverside Bar & Restaurant",
@@ -207,26 +107,6 @@
         "source": "recurring",
         "lat": 18.7907,
         "lng": 99.0035
-    },
-    {
-        "id": "chiang-mai-pub-crawl-4-venues-beer-buffe-6dcae5-2026-12-16",
-        "title": "Chiang Mai Pub Crawl: 4 Venues, Beer Buffet & VIP Entry",
-        "venue": "Commuse x Connected nimman7",
-        "neighborhood": "Nimman",
-        "date": "2026-12-16",
-        "time": "8:30 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tonight",
-        "description": "Chiang Mai Pub Crawl: 4 Venues, Beer Buffet & VIP Entry is a relaxed social meet-up at Commuse x Connected nimman7. It starts at 8:30 PM on Wednesday 16 December. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/chiang-mai-pub-crawl-4-venues-beer-buffet-vip-entry/events/317775892/",
-        "mapsUrl": "https://maps.google.com/?q=Commuse+x+Connected+nimman7+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
     },
     {
         "id": "live-jazz-at-north-gate-619c97-2026-12-16",
@@ -275,6 +155,26 @@
         "lng": 99.0003
     },
     {
+        "id": "morning-light-at-the-lake-with-dr-sid-mo-36b471-2026-12-17",
+        "title": "Morning Light at the Lake with Dr. Sid | Movement Week",
+        "venue": "4Seas Nimman Coliving Coworking Space",
+        "neighborhood": "Nimman",
+        "date": "2026-12-17",
+        "time": "7:00 AM - 8:00 AM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "Morning Light at the Lake with Dr. Sid | Movement Week is an easy way to meet people in town at 4Seas Nimman Coliving Coworking Space. It starts at 7:00 AM on Thursday 17 December. Hosted by Zuzalu Longevity Chiang Mai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/zuzalu-longevity-chiang-mai/events/317800793/",
+        "mapsUrl": "https://maps.google.com/?q=4Seas+Nimman+Coliving+Coworking+Space+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
+        "source": "meetup"
+    },
+    {
         "id": "free-yoga-in-the-park-91dd70-2026-12-17",
         "title": "Free Yoga in the Park",
         "venue": "Nong Buak Haad Park",
@@ -298,6 +198,26 @@
         "lng": 98.9793
     },
     {
+        "id": "men-the-brave-man-experience-the-obstacl-992ba9-2026-12-17",
+        "title": "Men: The Brave Man Experience · The Obstacle is the Way | Movement Week",
+        "venue": "Zuzalu Longevity Building",
+        "neighborhood": "Nimman",
+        "date": "2026-12-17",
+        "time": "9:00 AM - 12:00 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "Men: The Brave Man Experience · The Obstacle is the Way | Movement Week is a relaxed social meet-up at Zuzalu Longevity Building in Nimman. It starts at 9:00 AM on Thursday 17 December. Hosted by Zuzalu Longevity Chiang Mai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/zuzalu-longevity-chiang-mai/events/317800843/",
+        "mapsUrl": "https://maps.google.com/?q=Zuzalu+Longevity+Building+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
+        "source": "meetup"
+    },
+    {
         "id": "the-best-thai-cooking-class-in-chiang-ma-8a5b15-2026-12-17",
         "title": "The Best Thai Cooking Class in Chiang Mai (Half-Day)",
         "venue": "Chiang Mai (see listing)",
@@ -315,26 +235,6 @@
             "class"
         ],
         "imageUrl": "./assets/images/opt/courses-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "women-move-restore-repeat-movement-week-c0cece-2026-12-17",
-        "title": "Women: Move, Restore, Repeat | Movement Week",
-        "venue": "Zuzalu Longevity Building",
-        "neighborhood": "Nimman",
-        "date": "2026-12-17",
-        "time": "9:00 AM - 12:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "Women: Move, Restore, Repeat | Movement Week is an easy way to meet people in town at Zuzalu Longevity Building in Nimman. It starts at 9:00 AM on Thursday 17 December. Hosted by Zuzalu Longevity Chiang Mai. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/zuzalu-longevity-chiang-mai/events/317800827/",
-        "mapsUrl": "https://maps.google.com/?q=Zuzalu+Longevity+Building+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
         "source": "meetup"
     },
     {
@@ -359,26 +259,6 @@
         "source": "recurring"
     },
     {
-        "id": "thursday-coffee-day-a5ec99-2026-12-17",
-        "title": "周四咖啡日 · Thursday Coffee Day",
-        "venue": "清迈真际禅林",
-        "neighborhood": "Hang Dong",
-        "date": "2026-12-17",
-        "time": "9:30 AM - 11:30 AM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "Tomorrow",
-        "description": "周四咖啡日 · Thursday Coffee Day is a relaxed social meet-up at 清迈真际禅林 in Hang Dong. It starts at 9:30 AM on Thursday 17 December. Hosted by Chiang Mai Mindfulpeace Academy. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/mindfulpeace-cm/events/317809786/",
-        "mapsUrl": "https://maps.google.com/?q=%E6%B8%85%E8%BF%88%E7%9C%9F%E9%99%85%E7%A6%85%E6%9E%97+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
-        "source": "meetup"
-    },
-    {
         "id": "every-thursday-insightful-meaningful-cof-680908-2026-12-17",
         "title": "Every Thursday: Insightful & Meaningful Coffee Conversations in Chiang Mai",
         "venue": "Sweet Cup Coffee",
@@ -392,6 +272,46 @@
         "description": "Every Thursday: Insightful & Meaningful Coffee Conversations in Chiang Mai is a relaxed social meet-up at Sweet Cup Coffee. It starts at 11:00 AM on Thursday 17 December. Hosted by Chiang Mai Professionals, Expats, and Digital Nomads. Check the listing for cost and booking.",
         "link": "https://www.meetup.com/chiang-mai-professionals-expats-and-digital-nomads/events/317771899/",
         "mapsUrl": "https://maps.google.com/?q=Sweet+Cup+Coffee+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
+        "source": "meetup"
+    },
+    {
+        "id": "cmu-day-4-balance-stability-fall-prevent-eecf7a-2026-12-17",
+        "title": "CMU Day 4: Balance, Stability & Fall Prevention | Movement Week",
+        "venue": "Zuzalu Longevity Building",
+        "neighborhood": "Nimman",
+        "date": "2026-12-17",
+        "time": "1:00 PM - 4:00 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "CMU Day 4: Balance, Stability & Fall Prevention | Movement Week is a relaxed social meet-up at Zuzalu Longevity Building in Nimman. It starts at 1:00 PM on Thursday 17 December. Hosted by Zuzalu Longevity Chiang Mai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/zuzalu-longevity-chiang-mai/events/317798405/",
+        "mapsUrl": "https://maps.google.com/?q=Zuzalu+Longevity+Building+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
+        "source": "meetup"
+    },
+    {
+        "id": "paracetamol-after-seeing-the-pain-inside-97ac99-2026-12-17",
+        "title": "Paracetamol after seeing the pain inside me",
+        "venue": "Lecker Café & Bistro",
+        "neighborhood": "Old City",
+        "date": "2026-12-17",
+        "time": "4:00 PM - 6:00 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "Paracetamol after seeing the pain inside me is an easy way to meet people in town at Lecker Café & Bistro in Old City. It starts at 4:00 PM on Thursday 17 December. Hosted by Chiang Mai Mens Support Meetup Group. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/chiang-mai-mens-support-meetup-group/events/317616844/",
+        "mapsUrl": "https://maps.google.com/?q=Lecker+Caf%C3%A9+%26+Bistro+Chiang+Mai",
         "tags": [
             "meetup"
         ],
@@ -452,6 +372,26 @@
         "description": "New In Town Meetup: Welcome to Chiang Mai is an easy way to meet people in town at SHINE ON – Social Bar & Restaurant in Nimman. It starts at 6:00 PM on Thursday 17 December. Hosted by Make New Friends in Chiang Mai. Check the listing for cost and booking.",
         "link": "https://www.meetup.com/makenewfriendsinchiangmai/events/317733229/",
         "mapsUrl": "https://maps.google.com/?q=SHINE+ON+%E2%80%93+Social+Bar+%26+Restaurant+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
+        "source": "meetup"
+    },
+    {
+        "id": "strategy-thursdays-a2a2ac-2026-12-17",
+        "title": "Strategy Thursdays",
+        "venue": "Game Tree Cafe",
+        "neighborhood": "Nimman",
+        "date": "2026-12-17",
+        "time": "6:00 PM - 11:00 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "Tomorrow",
+        "description": "Strategy Thursdays is an easy way to meet people in town at Game Tree Cafe in Nimman. It starts at 6:00 PM on Thursday 17 December. Hosted by Chiang Mai Professionals, Expats, and Digital Nomads. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/chiang-mai-professionals-expats-and-digital-nomads/events/317604577/",
+        "mapsUrl": "https://maps.google.com/?q=Game+Tree+Cafe+Chiang+Mai",
         "tags": [
             "meetup"
         ],
@@ -875,6 +815,24 @@
         "lng": 99.0003
     },
     {
+        "id": "chiangmai-serenade-string-orchestra-pres-bc8db4-2026-12-19",
+        "title": "Chiangmai Serenade String Orchestra presents The Mozart’s Chronicles",
+        "venue": "Chiang Mai (see listing)",
+        "neighborhood": "Chiang Mai",
+        "date": "2026-12-19",
+        "time": "All day",
+        "category": "Culture",
+        "type": "culture",
+        "is_free": false,
+        "timeStatus": "This Weekend",
+        "description": "Chiangmai Serenade String Orchestra presents The Mozart’s Chronicles is an arts and culture outing in Chiang Mai. It takes place on Saturday 19 December. Check the listing for cost and booking.",
+        "link": "https://www.chiangmaicitylife.com/citynow/whats-on/arts-and-exhibitions/chiangmai-serenade-string-orchestra-presents-the-mozarts-chronicles-a-four-part-mozart-piano-concerto-series/",
+        "mapsUrl": "https://maps.google.com/?q=Chiang+Mai",
+        "tags": [],
+        "imageUrl": "./assets/images/opt/culture-960.jpg",
+        "source": "citylife"
+    },
+    {
         "id": "muay-thai-class-for-beginners-at-sense-d-cdaa5b-2026-12-19",
         "title": "Muay Thai class for beginners at Sense Dhara Dhevi Wellness Club",
         "venue": "Sense Dhara Dhevi Wellness Club",
@@ -1020,6 +978,26 @@
         ],
         "imageUrl": "./assets/images/opt/culture-960.jpg",
         "source": "recurring"
+    },
+    {
+        "id": "when-fake-it-till-you-make-it-crosses-th-c066c6-2026-12-19",
+        "title": "When \"Fake It Till You Make It\" Crosses the Line in Chiang Mai",
+        "venue": "Hideaway",
+        "neighborhood": "Chiang Mai",
+        "date": "2026-12-19",
+        "time": "12:00 PM - 3:00 PM",
+        "category": "Language & Social",
+        "type": "language",
+        "is_free": false,
+        "timeStatus": "This Weekend",
+        "description": "When \"Fake It Till You Make It\" Crosses the Line in Chiang Mai is an easy way to meet people in town at Hideaway. It starts at 12:00 PM on Saturday 19 December. Hosted by Socrates Café - Chiang Mai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/socrates-cafe-chiang-mai/events/316550216/",
+        "mapsUrl": "https://maps.google.com/?q=Hideaway+Chiang+Mai",
+        "tags": [
+            "meetup"
+        ],
+        "imageUrl": "./assets/images/opt/community-960.jpg",
+        "source": "meetup"
     },
     {
         "id": "wired-differently-neurodivergent-meetup-da482c-2026-12-19",
@@ -1281,6 +1259,26 @@
         "lng": 98.9966
     },
     {
+        "id": "free-doi-suthep-hiking-cultural-experien-6faedd-2026-12-20",
+        "title": "Free Doi Suthep Hiking & Cultural Experience",
+        "venue": "ดอยสุเทพไมย",
+        "neighborhood": "Nimman",
+        "date": "2026-12-20",
+        "time": "6:45 AM - 7:00 AM",
+        "category": "Workouts",
+        "type": "workout",
+        "is_free": true,
+        "timeStatus": "This Weekend",
+        "description": "Free Doi Suthep Hiking & Cultural Experience is a get-moving session at ดอยสุเทพไมย in Nimman. It starts at 6:45 AM on Sunday 20 December. Hosted by Chiang Mai Professionals, Expats, and Digital Nomads. Entry is free.",
+        "link": "https://www.meetup.com/chiang-mai-professionals-expats-and-digital-nomads/events/317831120/",
+        "mapsUrl": "https://maps.google.com/?q=%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%AA%E0%B8%B8%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B9%84%E0%B8%A1%E0%B8%A2+Chiang+Mai",
+        "tags": [
+            "hiking"
+        ],
+        "imageUrl": "./assets/images/opt/workout-960.jpg",
+        "source": "meetup"
+    },
+    {
         "id": "free-yoga-in-the-park-738b1b-2026-12-20",
         "title": "Free Yoga in the Park",
         "venue": "Nong Buak Haad Park",
@@ -1475,26 +1473,6 @@
             "walk"
         ],
         "imageUrl": "./assets/images/opt/workout-960.jpg",
-        "source": "meetup"
-    },
-    {
-        "id": "all-day-gaming-0fccfd-2026-12-20",
-        "title": "All Day Gaming",
-        "venue": "Game Tree Cafe",
-        "neighborhood": "Nimman",
-        "date": "2026-12-20",
-        "time": "7:00 PM - 9:00 PM",
-        "category": "Language & Social",
-        "type": "language",
-        "is_free": false,
-        "timeStatus": "This Weekend",
-        "description": "All Day Gaming is a relaxed social meet-up at Game Tree Cafe in Nimman. It starts at 7:00 PM on Sunday 20 December. Hosted by Chiang Mai Professionals, Expats, and Digital Nomads. Check the listing for cost and booking.",
-        "link": "https://www.meetup.com/chiang-mai-professionals-expats-and-digital-nomads/events/317822068/",
-        "mapsUrl": "https://maps.google.com/?q=Game+Tree+Cafe+Chiang+Mai",
-        "tags": [
-            "meetup"
-        ],
-        "imageUrl": "./assets/images/opt/community-960.jpg",
         "source": "meetup"
     },
     {
@@ -1919,6 +1897,26 @@
         "source": "eventbrite",
         "lat": 18.79523,
         "lng": 98.93557
+    },
+    {
+        "id": "sketch-club-attika-studio-a461f1-2026-12-23",
+        "title": "Sketch Club @Attika Studio",
+        "venue": "attika studio Café & Workshop",
+        "neighborhood": "Riverside",
+        "date": "2026-12-23",
+        "time": "3:00 PM - 5:00 PM",
+        "category": "Culture",
+        "type": "culture",
+        "is_free": false,
+        "timeStatus": "Upcoming",
+        "description": "Sketch Club @Attika Studio is a cultural event at attika studio Café & Workshop in Riverside. It starts at 3:00 PM on Wednesday 23 December. Hosted by Attika Studio Chiangmai. Check the listing for cost and booking.",
+        "link": "https://www.meetup.com/attika-studio-chiangmai/events/317797471/",
+        "mapsUrl": "https://maps.google.com/?q=attika+studio+Caf%C3%A9+%26+Workshop+Chiang+Mai",
+        "tags": [
+            "sketch"
+        ],
+        "imageUrl": "./assets/images/opt/culture-960.jpg",
+        "source": "meetup"
     },
     {
         "id": "monk-chat-at-wat-suan-dok-53fe0c-2026-12-23",
